@@ -1,0 +1,95 @@
+
+body {
+    font-family: Arial, sans-serif;
+    color: #333333;
+    background-color: #f4f8fb;
+    margin: 0;
+}
+
+header {
+    background-color: #0057b8;
+    color: white;
+    padding: 25px 20px;
+    border-bottom: 4px solid #ffcc00;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: #F0E6D2; 
+    background-color: #0A141E; 
+    margin: 0;
+}
+
+header {
+    background-color: #091428;
+    color: #F0E6D2;
+    padding: 25px 20px;
+    border-bottom: 4px solid #C8AA6E; 
+    text-align: center;
+}
+
+h1 {
+    font-size: 2.2rem;
+    font-weight: bold;
+    color: #F0E6D2;
+    margin: 0;
+}
+
+section {
+    background-color: #1E232A;
+    border: 1px solid #C8AA6E; 
+    border-radius: 8px;
+    padding: 20px;
+    margin: 20px auto;
+    max-width: 600px; 
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.5); 
+    text-align: center;
+}
+
+.mise-en-avant {
+    background-color: #091428;
+    border-left: 5px solid #C8AA6E;
+}
+
+h2 {
+    color: #C8AA6E; /* Or LoL */
+    font-size: 1.5rem;
+    border-bottom: 2px solid #091428;
+    padding-bottom: 5px;
+    margin-top: 10px;
+}
+
+img {
+    width: 250px;
+    height: auto;
+    border-radius: 8px;
+    border: 2px solid #C8AA6E;
+    margin: 10px 0;
+}
+
+p {
+    line-height: 1.6;
+    color: #A09B8C;
+}
+
+a {
+    color: #C8AA6E;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+
+a:hover {
+    text-decoration: underline;
+    color: #005A82; 
+}
+
+
+footer {
+    background-color: #010A13;
+    color: #A09B8C;
+    padding: 20px;
+    text-align: center;
+    font-size: 0.9rem;
+    border-top: 2px solid #C8AA6E;
+}
